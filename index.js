@@ -201,7 +201,7 @@ async function generateTournamentBanner(name) {
       </defs>
       <rect width="1200" height="360" fill="url(#bg)"/>
       <rect x="18" y="18" width="1164" height="324" rx="22" fill="none" stroke="#ffd700" stroke-width="3" opacity=".75"/>
-      <text x="600" y="105" text-anchor="middle" font-family="Georgia, serif" font-size="32" fill="#ffd700">♠  POKER.NOW TOURNAMENT  ♣</text>
+      <text x="600" y="105" text-anchor="middle" font-family="Georgia, serif" font-size="32" fill="#ffd700">♠  POKERNOW.COM TOURNAMENT  ♣</text>
       <text x="600" y="205" text-anchor="middle" font-family="Arial, sans-serif" font-size="46" font-weight="bold" fill="#ffffff">${safeName}</text>
       <text x="600" y="270" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" fill="#d9f2e3">Register now • Good luck at the tables</text>
     </svg>
@@ -950,7 +950,7 @@ const slashCommands = [
 async function handleHelpCommand(interaction) {
   const helpEmbed = new EmbedBuilder()
     .setColor(0x5865f2)
-    .setTitle("🃏 Play Poker Tournament Bot — Help Center")
+    .setTitle("🃏  Poker Tournament Bot — Help Center")
     .setDescription(
       "Welcome to the Poker Tournament Bot!\n\n" +
       "Use the dropdown menu below to view detailed information about each command and feature."
